@@ -32,8 +32,8 @@ dist/
 *.egg-info/
 
 # Model Files
-*.pickle
-*.pkl
+
+
 *.joblib
 
 # Dataset Files
