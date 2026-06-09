@@ -22,8 +22,7 @@ Mumbai's real estate market is one of the most complex and expensive in India. T
 
 ## 🔍 Demo
 
-> **Live App:** *(Add your Streamlit Cloud URL here once deployed)*
-
+> **Live App:** *(https://mumbai-house-price-prediction-esvjdggeg7ncdjwyawucqw.streamlit.app/)
 ---
 
 ## 📂 Project Structure
